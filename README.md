@@ -1,4 +1,4 @@
-# transit-astrophysics
+# Exoplanet Detection with Stellar Transit Photometry
 Detecting Exoplanets with Kepler Light data.
 
 To download the dataset:
