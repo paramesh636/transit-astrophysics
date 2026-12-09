@@ -1,0 +1,19 @@
+KIC ID: 010000162
+Candidates:
+  • Planet 1 (Candidate #7):
+      Orbital Period : 108.162829 days
+      Transit Epoch  : 224.629760 (BKJD)
+      Estimated Size : 1.6541
+      SNR            : 3.21
+      Detections     : 1 (Epochs: [224.6298])
+-------------------------------------------------------
+
+KIC ID: 010187159
+Candidates:
+  • Planet 1 (Candidate #6):
+      Orbital Period : 7.9658971 days
+      Transit Epoch  : 312.02148 (BKJD)
+      Estimated Size : 2.27427295
+      SNR            : 8.5053989
+      Detections     : 2 (Epochs: [312.021489, 224.40478])
+
